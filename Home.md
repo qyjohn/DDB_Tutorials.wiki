@@ -5,13 +5,29 @@ In this tutorial, we will cover some basic techniques in using the AmazonDynamoD
 (2) SSH into the EC2 instance to install OpenJDK and git, then clone the DDB_Tutorials repo.
 
 ~~~~
+cd ~
 sudo apt update
-sudo apt install openjdk-8-jdk git
+sudo apt install openjdk-8-jdk git unzip
 git clone https://github.com/qyjohn/DDB_Tutorials
 ~~~~
 
 (3) Download and configure AWS SDK for Java.
 
 ~~~~
+cd ~
 wget https://sdk-for-java.amazonwebservices.com/latest/aws-java-sdk.zip
+unzip aws-java-sdk.zip
+mkdir JARS
+cd JARS
+cp ~/aws-java-sdk-1.11.636/lib/aws-java-sdk-1.11.636.jar .
+cp ~/aws-java-sdk-1.11.636/third-party/lib/*.jar .
+export CLASSPATH=~/JARS/*:.
 ~~~~
+
+Edit ~/.bash_profile, with the following line:
+
+~~~~
+export CLASSPATH=~/JARS/*:.
+~~~~
+
+(4) Now you can move forward with the rest of this tutorial.
