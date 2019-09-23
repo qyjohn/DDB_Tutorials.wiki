@@ -26,7 +26,7 @@ cp ~/aws-java-sdk-1.11.636/third-party/lib/*.jar .
 export CLASSPATH=~/JARS/*:.
 ~~~~
 
-Edit ~/.bash_profile, with the following line:
+Edit configuration file **~/.bash_profile**, with the following line:
 
 ~~~~
 export CLASSPATH=~/JARS/*:.
