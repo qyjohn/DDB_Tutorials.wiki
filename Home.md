@@ -32,4 +32,13 @@ Edit configuration file **~/.bash_profile**, with the following line:
 export CLASSPATH=~/JARS/*:.
 ~~~~
 
-(4) Now you can move forward with the rest of this tutorial.
+(4) Download log4j.
+
+~~~~
+cd ~
+wget http://apache.mirror.serversaustralia.com.au/logging/log4j/1.2.17/log4j-1.2.17.tar.gz
+tar zxvf log4j-1.2.17.tar.gz
+cp ~/apache-log4j-1.2.17/log4j-1.2.17.jar ~/JARS/
+~~~~
+
+(5) Now you can move forward with the rest of this tutorial.
