@@ -1,6 +1,8 @@
 In this tutorial, we will cover some basic techniques in using the AmazonDynamoDBClient in the AWS SDK for Java to interact with the DynamoDB service. This tutorial requires you to create a DynamoDB table with a partition key (hash, S) and a range key (sort, N). The source code used in this tutorial is available in the code repo.
 
-(1) Launch an EC2 instance with the *Ubuntu Server 18.04 LTS (HVM), SSD Volume Type* AMI.
+To get started, please prepare the following test environment:
+
+(1) Launch an EC2 instance with the **Ubuntu Server 18.04 LTS (HVM), SSD Volume Type** AMI. You need to attach an IAM role with DynamoDB access to the EC2 instance. 
 
 (2) SSH into the EC2 instance to install OpenJDK and git, then clone the DDB_Tutorials repo.
 
