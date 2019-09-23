@@ -13,7 +13,7 @@ sudo apt install openjdk-8-jdk git unzip
 git clone https://github.com/qyjohn/DDB_Tutorials
 ~~~~
 
-(3) Download and configure AWS SDK for Java.
+(3) Download and configure AWS SDK for Java. Note that you might get a different version number. 
 
 ~~~~
 cd ~
